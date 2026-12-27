@@ -20,8 +20,7 @@ Quick start
 You’ll need Python 3.11, Git and a Gemini API key. Use fictional reports only. Google receives extracted text and questions, and the app keeps a local search index.
 
 1. Clone the project
-git clone https://github.com/Tushargarg09/Health-Assistant.git
-cd Health-Assistant
+git clone https://github.com/Tushargarg09/Health-Assistant-ChatBot
 2. Choose your operating system and start the app
 <details>
 <summary><strong>Windows · PowerShell</strong></summary>py -3.11 -m venv .venv
