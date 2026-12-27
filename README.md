@@ -1,20 +1,20 @@
 <p align="center">
 <picture>
-  <source media="(max-width: 600px)" srcset="docs/health-assistant/header-small.png">
-  <img src="docs/health-assistant/header.png" width="100%" alt="Health Assistant — AI Medical Report Analyzer">
+  <source media="(max-width: 600px)" srcset="./header-small.png">
+  <img src="./header.png" width="100%" alt="Health Assistant — AI Medical Report Analyzer">
 </picture>
 </p><p align="center">
-  <a href="docs/health-assistant/sample-report.pdf"><strong>Sample PDF</strong></a> ·
+  <a href="./sample-report.pdf"><strong>Sample PDF</strong></a> ·
   <a href="#quick-start">Setup</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#faq">FAQ</a>
 </p>Health Assistant finds test results across multiple PDFs. Ask for a test by name to see its value, unit and the reference range printed in the report.
 <p align="center">
 <picture>
-  <source media="(max-width: 600px)" srcset="docs/health-assistant/example-small.png">
-  <img src="docs/health-assistant/example.png" width="100%" alt="Fictional example. The question “What is my hemoglobin level?” matches the hemoglobin row in report DEMO-042. The result is 13.4 g/dL and the printed range is 12.0–16.0 g/dL.">
+  <source media="(max-width: 600px)" srcset="./example-small.png">
+  <img src="./example.png" width="100%" alt="Fictional example. The question “What is my hemoglobin level?” matches the hemoglobin row in report DEMO-042. The result is 13.4 g/dL and the printed range is 12.0–16.0 g/dL.">
 </picture>
-</p>Try asking “What is my vitamin D level?” The [sample PDF](docs/health-assistant/sample-report.pdf) has no vitamin D result. The expected reply is “Information not found in report.”
+</p>Try asking “What is my vitamin D level?” The [sample PDF](./sample-report.pdf) has no vitamin D result. The expected reply is “Information not found in report.”
 
 Quick start
 You’ll need Python 3.11, Git and a Gemini API key. Use fictional reports only. Google receives extracted text and questions, and the app keeps a local search index.
@@ -33,15 +33,15 @@ cd Health-Assistant
 .venv/bin/python -m streamlit run streamlit_App.py
 </details>3. Try the sample
 1. Open the local URL Streamlit prints, usually localhost:8501. Enter your API key in the password field.
-2. In the sidebar, upload [sample-report.pdf](docs/health-assistant/sample-report.pdf) from the docs/health-assistant folder. Click Submit & Process and wait for Done.
+2. In the sidebar, upload [sample-report.pdf](./sample-report.pdf) from the docs/health-assistant folder. Click Submit & Process and wait for Done.
 3. Type What is my hemoglobin level? and click Ask Question. Look for 13.4 g/dL in the reply.
 You can ask more questions about the same files. When you change the selection, click Submit & Process again to replace the previous index.
 How it works
 The Streamlit app uses retrieval-augmented generation (RAG). LangChain splits the reports into passages. For each question, FAISS finds relevant passages and Gemini uses them to write the answer.
 <p align="center">
 <picture>
-  <source media="(max-width: 600px)" srcset="docs/health-assistant/flow-small.png">
-  <img src="docs/health-assistant/flow.png" width="100%" alt="The app embeds PDF passages and the question. FAISS searches the indexed passages and Gemini uses the matches to answer the question.">
+  <source media="(max-width: 600px)" srcset="./flow-small.png">
+  <img src="./flow.png" width="100%" alt="The app embeds PDF passages and the question. FAISS searches the indexed passages and Gemini uses the matches to answer the question.">
 </picture>
 </p><details>
 <summary><strong>Explore the tools and model settings</strong></summary>Component	Role
