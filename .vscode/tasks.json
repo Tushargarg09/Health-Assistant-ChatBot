@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Health Assistant",
+			"type": "shell",
+			"command": ".\\.venv\\app\\Scripts\\python.exe",
+			"args": [
+				"-m",
+				"streamlit",
+				"run",
+				"streamlit_App.py",
+				"--server.address=127.0.0.1",
+				"--server.headless=true",
+				"--server.port=8501"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
